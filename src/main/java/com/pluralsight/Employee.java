@@ -35,6 +35,6 @@ public class Employee {
 
     //Calculate gross pay
     public double getGrossPay(){
-        return hoursWorked * payRate;
+        return this.hoursWorked * this.payRate;
     }
 }
